@@ -9,7 +9,7 @@
 <meta property="og:title" content="玄関を開けた瞬間、空気がちがう家。｜mokumoku 家づくり無料相談">
 <meta property="og:description" content="横浜・大倉山の女性建築家と建てる自然素材の家。無料相談60〜90分、しつこい営業はしません。">
 <meta property="og:url" content="https://divineyukiko.github.io/mokumoku-lp/">
-<meta property="og:image" content="https://divineyukiko.github.io/mokumoku-lp/img/hero.jpg">
+<meta property="og:image" content="https://divineyukiko.github.io/mokumoku-lp/img/hero_koushi.jpg">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -106,11 +106,13 @@ header .btn{min-height:40px;padding:0 18px;font-size:14px}
 
 /* ヒーロー */
 .hero{padding:0}
-.hero-media{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--paper-2)}
+.hero-media{position:relative;aspect-ratio:948/600;overflow:hidden;background:var(--paper-2)}
 .hero-media img{width:100%;height:100%;object-fit:cover}
-.hero-body{padding:40px 0 56px}
-.hero h1{font-size:clamp(30px,7.2vw,56px);font-weight:500;line-height:1.35;margin:10px 0 22px}
-.hero .lead{font-size:17px;line-height:2;color:var(--ink);margin-bottom:28px}
+.hero-body{padding:26px 0 48px}
+.hero h1{font-size:clamp(29px,7.2vw,56px);font-weight:500;line-height:1.35;margin:6px 0 14px}
+.hero .lead{font-size:16px;line-height:1.9;color:var(--ink);margin-bottom:20px}
+.hero .visit-link{display:inline-block;margin-top:14px;font-size:14px;color:var(--moss);font-weight:700;text-underline-offset:4px}
+.hero .lead-more{font-size:14px;color:var(--ink-2);margin-top:18px;line-height:1.9}
 .hero .lead strong{font-weight:700}
 .hero .note{font-size:13px;color:var(--ink-2);margin-top:16px;line-height:1.8}
 @media (min-width:900px){
@@ -128,6 +130,24 @@ header .btn{min-height:40px;padding:0 18px;font-size:14px}
 .strip li{font-size:12px}
 @media (min-width:900px){.strip li{font-size:13px}.strip li b{font-size:19px;letter-spacing:.06em}}
 @media (min-width:900px){.strip ul{grid-template-columns:repeat(4,1fr)}}
+
+/* まず見てみたい方へ（軽い入口） */
+.visit{background:var(--white)}
+.visit .intro{margin:14px 0 30px;font-size:16px}
+.visit-grid{display:grid;gap:22px}
+.visit-card{background:var(--paper);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.visit-card img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.visit-card .body{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.visit-card .badge{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.1em;border:1px solid var(--moss);color:var(--moss);border-radius:999px;padding:2px 12px}
+.visit-card h3{font-size:clamp(20px,3.4vw,24px)}
+.visit-card .when{font-family:var(--font-display);font-size:17px;line-height:1.7;letter-spacing:.04em}
+.visit-card .where{font-size:13px;color:var(--ink-2);line-height:1.7}
+.visit-card p.desc{font-size:15px;line-height:1.9}
+.visit-card .cta-row{margin-top:auto;padding-top:8px}
+.visit-card .btn{min-height:50px;font-size:15px}
+.nw{white-space:nowrap}
+.visit .cafe{margin-top:22px;font-size:14px;color:var(--ink-2)}
+@media (min-width:900px){.visit-grid{grid-template-columns:1fr 1fr}}
 
 /* 悩み */
 .worries{background:var(--paper)}
@@ -268,20 +288,21 @@ footer small{display:block;opacity:.6}
 <!-- ヒーロー -->
 <section class="hero">
   <div class="hero-media">
-    <img src="img/hero.jpg" alt="吹き抜けの梁と無垢の床、大きな窓から光が入るリビング" width="1800" height="1200" fetchpriority="high">
+    <img src="img/hero_koushi.jpg" alt="木の縦格子の奥に、窓辺のベンチと造り付けの本棚がある部屋" width="948" height="600" fetchpriority="high">
   </div>
   <div class="hero-body wrap">
     <p class="eyebrow">Yokohama / since 1972</p>
     <h1>玄関を開けた瞬間、<br>空気がちがう家。</h1>
-    <p class="lead">無垢の木と漆喰、羊毛の断熱材。<strong>女性建築家</strong>が設計し、自社の職人が建てる。1972年から横浜で、私たちはこの家づくりだけを続けてきました。設計の基準は、<strong>「赤ちゃんが安心してハイハイできる家」</strong>。</p>
+    <p class="lead">無垢の木と漆喰、羊毛の断熱材。<strong>女性建築家</strong>が設計し、自社の職人が建てる家を、1972年から横浜でつくってきました。</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSfEOABMwvTHU4A4W8ROUm7Ivu9yFZ7NJAUxwvPP7Oo1a6l8NQ/viewform" target="_blank" rel="noopener" data-ev="Lead">家づくり無料相談を予約する</a>
+      <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSfEOABMwvTHU4A4W8ROUm7Ivu9yFZ7NJAUxwvPP7Oo1a6l8NQ/viewform" target="_blank" rel="noopener" data-ev="Lead">無料相談を予約する</a>
       <a class="btn btn-line" href="https://line.me/R/ti/p/@moku2house.co.jp" target="_blank" rel="noopener" data-ev="Contact">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C6.48 2 2 5.64 2 10.13c0 4.02 3.57 7.39 8.39 8.02.33.07.77.22.88.5.1.26.07.66.03.92l-.14.86c-.04.26-.2 1 .88.55 1.08-.46 5.82-3.43 7.94-5.87C21.45 13.5 22 11.9 22 10.13 22 5.64 17.52 2 12 2zM8.2 12.9H6.1a.5.5 0 0 1-.5-.5V8.5a.5.5 0 1 1 1 0v3.4h1.6a.5.5 0 1 1 0 1zm1.9-.5a.5.5 0 1 1-1 0V8.5a.5.5 0 1 1 1 0v3.9zm4.6 0a.5.5 0 0 1-.9.3l-2-2.7v2.4a.5.5 0 1 1-1 0V8.5a.5.5 0 0 1 .9-.3l2 2.7V8.5a.5.5 0 1 1 1 0v3.9zm3.3-2.5a.5.5 0 1 1 0 1h-1.6v1h1.6a.5.5 0 1 1 0 1h-2.1a.5.5 0 0 1-.5-.5V8.5a.5.5 0 0 1 .5-.5h2.1a.5.5 0 1 1 0 1h-1.6v.9H18z"/></svg>
-        LINEで気軽に聞く
+        LINEで質問だけ
       </a>
     </div>
-    <p class="note">大倉山駅 徒歩1分の店舗で、お茶を一服ご用意してお待ちしています。<br>ご相談は無料・60〜90分。しつこい営業はしません。</p>
+    <a class="visit-link" href="#visit">見学会や、予約なしで行ける日もあります ↓</a>
+    <p class="lead-more">設計の基準は「赤ちゃんが安心してハイハイできる家」。大倉山駅 徒歩1分の店舗で、お茶を一服ご用意してお待ちしています。ご相談は無料・60〜90分。しつこい営業はしません。</p>
   </div>
 </section>
 
@@ -296,6 +317,45 @@ footer small{display:block;opacity:.6}
     </ul>
   </div>
 </div>
+
+<!-- まず見てみたい方へ -->
+<section class="visit" id="visit">
+  <div class="wrap">
+    <p class="eyebrow">Visit first</p>
+    <h2>相談の前に、<br>まず見てみたい方へ。</h2>
+    <p class="intro">いきなり相談はちょっと…という方は、見学だけ、お茶を飲みに来るだけでも大丈夫です。</p>
+    <div class="visit-grid">
+      <article class="visit-card">
+        <img src="img/kengaku_kouzou.jpg" alt="上棟後の木の骨組みと夕方の空" loading="lazy" width="750" height="1000">
+        <div class="body">
+          <span class="badge">完全予約制・無料</span>
+          <h3>構造見学会　建築中の家の中へ</h3>
+          <p class="when"><span class="nw">12月20日（日）</span>・<span class="nw">12月27日（日）</span>・<span class="nw">1月10日（日）</span><br>各日 10:00〜16:00</p>
+          <p class="where">川崎市宮前区宮崎の新築現場（詳しい場所はご予約時にお伝えします）</p>
+          <p class="desc">壁や床でふさがる前の、いまだけ見られる骨組み。4寸角の国産無垢材の柱や梁、壁の中の羊毛の断熱材まで、建築家の櫻井由紀子がご案内します。</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSfEOABMwvTHU4A4W8ROUm7Ivu9yFZ7NJAUxwvPP7Oo1a6l8NQ/viewform" target="_blank" rel="noopener" data-ev="Lead">見学会を予約する</a>
+            <a class="btn btn-line" href="https://line.me/R/ti/p/@moku2house.co.jp" target="_blank" rel="noopener" data-ev="Contact">LINEで予約</a>
+          </div>
+        </div>
+      </article>
+      <article class="visit-card">
+        <img src="img/store.jpg" alt="大倉山店舗のカウンター。木の一枚板に茶器が置かれている" loading="lazy" width="1400" height="1029">
+        <div class="body">
+          <span class="badge">予約不要・無料</span>
+          <h3>年末年始、由紀子とおしゃべり。</h3>
+          <p class="when"><span class="nw">12月29日（火）</span>・<span class="nw">12月30日（水）</span>・<span class="nw">1月3日（日）</span><br>各日 13:00〜17:00</p>
+          <p class="where">mokumoku 大倉山（大倉山駅 徒歩1分）</p>
+          <p class="desc">茶席でも、相談会でもありません。温かいお茶を淹れて、建築家の櫻井由紀子が店でお待ちしています。家のことでも、そうでなくても。手ぶらでお立ち寄りください。</p>
+          <div class="cta-row">
+            <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%B8%AF%E5%8C%97%E5%8C%BA%E5%A4%A7%E5%80%89%E5%B1%B13-1-8" target="_blank" rel="noopener" data-ev="FindLocation">店の場所を見る（地図）</a>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="cafe">ふだんも、cafe大倉山の営業日（木・金・土）なら、お茶だけでもお気軽にどうぞ。</p>
+  </div>
+</section>
 
 <!-- 悩み -->
 <section class="worries">
@@ -515,8 +575,8 @@ footer small{display:block;opacity:.6}
 
 <!-- スマホ用の固定ボタン -->
 <div class="stickybar" aria-label="お問い合わせ">
-  <a class="btn btn-line" href="https://line.me/R/ti/p/@moku2house.co.jp" target="_blank" rel="noopener" data-ev="Contact">LINEで聞く<small>友だち追加して質問</small></a>
-  <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSfEOABMwvTHU4A4W8ROUm7Ivu9yFZ7NJAUxwvPP7Oo1a6l8NQ/viewform" target="_blank" rel="noopener" data-ev="Lead">無料相談を予約<small>フォーム・24時間受付</small></a>
+  <a class="btn btn-line" href="https://line.me/R/ti/p/@moku2house.co.jp" target="_blank" rel="noopener" data-ev="Contact">LINEで聞く<small>質問だけでもOK</small></a>
+  <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSfEOABMwvTHU4A4W8ROUm7Ivu9yFZ7NJAUxwvPP7Oo1a6l8NQ/viewform" target="_blank" rel="noopener" data-ev="Lead">見学・相談を予約<small>無料・24時間受付</small></a>
 </div>
 
 <script>
