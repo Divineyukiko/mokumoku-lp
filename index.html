@@ -132,6 +132,19 @@ header .btn{min-height:40px;padding:0 18px;font-size:14px}
 @media (min-width:900px){.strip ul{grid-template-columns:repeat(4,1fr)}}
 
 /* まず見てみたい方へ（軽い入口） */
+/* 冊子プレゼント */
+.booklet{background:var(--paper);border-top:1px solid var(--line)}
+.booklet-grid{display:grid;gap:30px;align-items:center}
+.booklet-pic{display:flex;justify-content:center;align-items:flex-end;padding:6px 0}
+.booklet-pic img{width:46%;max-width:230px;height:auto;box-shadow:0 10px 26px rgba(40,30,20,.22)}
+.booklet-pic img.in{margin-left:-9%;transform:translateY(-14px) rotate(2.5deg);z-index:0}
+.booklet-pic img.cv{position:relative;z-index:1;transform:rotate(-2deg)}
+.booklet .intro{margin:14px 0 16px;font-size:16px}
+.booklet ul{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:8px}
+.booklet li{padding-left:1.3em;position:relative;font-size:15px;line-height:1.8}
+.booklet li::before{content:"";position:absolute;left:0;top:.8em;width:8px;height:1px;background:var(--wood)}
+.booklet .note{font-size:13px;color:var(--ink-2);line-height:1.8;margin-top:12px}
+@media (min-width:900px){.booklet-grid{grid-template-columns:5fr 6fr;gap:50px}}
 .visit{background:var(--white)}
 .visit .intro{margin:14px 0 30px;font-size:16px}
 .visit-grid{display:grid;gap:22px}
@@ -301,6 +314,7 @@ footer small{display:block;opacity:.6}
         LINEで質問だけ
       </a>
     </div>
+    <a class="visit-link" href="#booklet">まずは冊子を読んでみる（無料でお届け）↓</a><br>
     <a class="visit-link" href="#visit">見学会や、予約なしで行ける日もあります ↓</a>
     <p class="lead-more">設計の基準は「赤ちゃんが安心してハイハイできる家」。大倉山駅 徒歩1分の店舗で、お茶を一服ご用意してお待ちしています。ご相談は無料・60〜90分。しつこい営業はしません。</p>
   </div>
@@ -317,6 +331,32 @@ footer small{display:block;opacity:.6}
     </ul>
   </div>
 </div>
+
+<!-- 冊子プレゼント -->
+<section class="booklet" id="booklet">
+  <div class="wrap">
+    <div class="booklet-grid">
+      <div class="booklet-pic">
+        <img class="cv" src="img/booklet_cover.jpg" alt="冊子「美しく暮らす。」の表紙。庭の緑ごしに木の室内が見える" loading="lazy" width="642" height="909">
+        <img class="in" src="img/booklet_in.jpg" alt="冊子の中のページ。施工事例の写真が並ぶ" loading="lazy" width="642" height="909">
+      </div>
+      <div>
+        <p class="eyebrow">Free booklet</p>
+        <h2>冊子「美しく暮らす。」を、<br>無料でお届けします。</h2>
+        <p class="intro">空気がちがう家は、どうやってつくるのか。素材のこと、骨組みのこと、実際に建てた家のことを、写真たっぷりの一冊にまとめました。</p>
+        <ul>
+          <li>無垢の木・漆喰・羊毛の断熱材。素材のはなし</li>
+          <li>新築とリノベーション、5つの住まいの実例</li>
+          <li>お金のこと、家づくりの流れ、よくあるご質問</li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://docs.google.com/forms/d/1Q7LabxuZasroLufleci4rkt60_2LrzAI09B5H7sHPQM/viewform" target="_blank" rel="noopener" data-ev="Lead">冊子を申し込む（無料）</a>
+        </div>
+        <p class="note">A5サイズ・16ページ。送料も無料です。印刷した冊子は、1月中旬までに郵送でお届けします。<br>お電話でのご連絡や、しつこい営業はいたしません。</p>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- まず見てみたい方へ -->
 <section class="visit" id="visit">
